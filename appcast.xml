@@ -4,37 +4,27 @@
         <title>keystro</title>
         <item>
             <title>1.6.0</title>
-            <pubDate>Fri, 01 Jan 2027 18:00:08 +0700</pubDate>
+            <pubDate>Fri, 01 Jan 2027 18:13:33 +0700</pubDate>
             <sparkle:version>114</sparkle:version>
             <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>What's new in Keystro for macOS v1.6.0</h2>
-<p><em>Compared with v1.5.18.</em></p>
-<h3>Settings and window behavior</h3>
-<ul>
-<li><strong>Settings opens reliably</strong> — fixed Settings rendering blank or white on launch, or staying hidden when restored from the menu bar. Restoring Settings also brings Keystro to the front.</li>
-<li><strong>Settings stays reachable across Spaces</strong> — Settings now opens on every desktop/Space instead of only the Space where it was first shown, so restoring it from the menu bar works wherever you are.</li>
-</ul>
-<h3>Overlays and key styles</h3>
-<ul>
-<li><strong>Cursor overlay stays anchored at display edges</strong> — fixed the cursor highlight jumping between displays when the pointer crosses a screen seam.</li>
-<li><strong>MetalChrome labels centered</strong> — key labels now sit optically centered on the key face.</li>
-<li><strong>Choose what overlays appear in screen captures</strong> — set overlays to Both, Cursor only, Keystroke only, or None.</li>
-<li><strong>More mouse feedback controls</strong> — click and scroll fades follow "Hide inputs after"; scroll indicators show each direction separately and have a vertical scroll color; side buttons X1/X2 light and fade like the other buttons; choose the on-screen mouse shape from a visual picker.</li>
-<li><strong>New cursor highlight modes</strong> — center the highlight on the screen or on the focused window instead of following the pointer.</li>
-</ul>
-<h3>Input, sounds, and licensing</h3>
-<ul>
-<li><strong>Alt+arrow keys stay out of other apps</strong> — fixed Alt+arrow shortcuts inserting unintended characters into the focused application.</li>
-<li><strong>More reliable keyboard sounds</strong> — sounds no longer occasionally fail to play after launch.</li>
-<li><strong>Updated licensing and links</strong> — new Polar license store management, case-insensitive license key entry, and updated website/social/Discord links.</li>
-</ul>
-<h3>Automatic updates</h3>
-<ul>
-<li><strong>Fixed in-app update detection</strong> — Keystro 1.6.0 is correctly recognized as newer than 1.5.x builds, so Sparkle offers the update and shows these release notes before installing.</li>
+            <description><![CDATA[<ul>
+<li>Fixed Settings window rendering blank, white, or hidden on launch or when restored from the menu bar</li>
+<li>Fixed Settings appearing only on one macOS desktop/Space</li>
+<li>Fixed cursor highlight jumping between displays at screen seams</li>
+<li>Fixed MetalChrome keycap labels sitting too low</li>
+<li>Added screen capture visibility options for overlays: Both, Cursor only, Keystroke only, or None</li>
+<li>Improved mouse click and scroll fade timing, per-direction scroll indicators, vertical scroll color, and side-button highlights</li>
+<li>Added visual mouse-shape picker and cursor highlight modes for center of screen and focused window</li>
+<li>Fixed Alt+arrow keys inserting unintended characters into other applications</li>
+<li>Fixed keyboard sounds occasionally failing to play after launch</li>
+<li>Updated license management and help links for the new Polar license store</li>
+<li>Improved license key entry to accept keys in any capitalization</li>
+<li>Updated website, social, and Discord links</li>
+<li>Fixed in-app updates so 1.6.0 is correctly offered over 1.5.x builds</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/Keystroapp/keystro-releases/releases/download/v1.6.0/keystro.zip" length="42096498" type="application/octet-stream" sparkle:edSignature="jaNfISKSrgLP1K4eeNdFxi8V1lRVtC6B8YgZ0Sm79yPZi/H6Sc1gtWhSh3OPOOz5cCJQK/0GsNxgu1NEdOSiDA=="/>
+            <enclosure url="https://github.com/Keystroapp/keystro-releases/releases/download/v1.6.0/keystro.zip" length="42096450" type="application/octet-stream" sparkle:edSignature="JGuk2vpySV9diblDHW3Oke9+LNkJ7bWFnbQ5XiyhgGN5Q5YwwzryZt8mfKFw2hHfk3m/TviK7xW/YaQB0NG7DQ=="/>
         </item>
         <item>
             <title>1.5.18</title>
